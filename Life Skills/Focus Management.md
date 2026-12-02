@@ -13,10 +13,10 @@
      tasks completed the next day stops bothering you as a distraction during deep work.
      
 ## 3. How can you implement the principles in your day to day life?
- - Block fixed deep-work hours: 2-3 hours daily, same time each day (mornings work best). Treat it like a meeting you can't skip.
+ - Block fixed deep-work hours: 2-3 hours daily, same time each day (mornings work best). Treating it like a meeting I can't skip.
  - Kill distractions: Phone in another room or on DND, close Slack/email/WhatsApp Web, block distracting sites with a blocker.
  - One task per block: Pick a single hard problem beforehand (a feature, a DSA topic, a Spring module). No tab-hopping.
- - Set a shutdown ritual: End each session by noting where you stopped and what's next, so restarting is frictionless.
+ - Set a shutdown ritual: End each session by noting where I stopped and what's next, so restarting is frictionless.
  - Batch shallow work: Emails, messages, applications, and small fixes go into one slot, usually afternoon.
  - Track it: Log deep-work hours daily. Aim to build from 1 hour to 3-4 over a few weeks.
  - Protect recovery: Take real breaks (walk, cycle), and don't push past ~4 hours of true focus a day.
